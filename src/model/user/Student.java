@@ -1,13 +1,20 @@
 package model.user;
 
+
 public abstract class Student extends User {
 	private int rollNo;
 	private int grade;
-	private String course;
-	private int currentClass;
+	private Course course;
 	private int fees;
 	
 		
+	public Student(int id, String name, int rollNo, int grade, Course course, int fees) {
+		super(id, name,"student");
+		this.rollNo = rollNo;
+		this.grade = grade;
+		this.course = course;
+		this.fees = fees;
+	}
 	public abstract String getDetails();
 	public abstract int calculateFees();
 	public int getRollNo() {
@@ -22,18 +29,13 @@ public abstract class Student extends User {
 	public void setGrade(int grade) {
 		this.grade = grade;
 	}
-	public String getCourse() {
+	public Course getCourse() {
 		return course;
 	}
-	public void setCourse(String course) {
+	public void setCourse(Course course) {
 		this.course = course;
 	}
-	public int getCurrentClass() {
-		return currentClass;
-	}
-	public void setCurrentClass(int currentClass) {
-		this.currentClass = currentClass;
-	}
+	
 	public int getFees() {
 		return fees;
 	}

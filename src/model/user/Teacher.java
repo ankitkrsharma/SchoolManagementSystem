@@ -23,5 +23,10 @@ public abstract class Teacher {
 	public void setDeductions(int deductions) {
 		this.deductions = deductions;
 	}
+	@Override
+	public String toString() {
+		// TODO Auto-generated method stub
+		return super.toString();
+	}
 
 }
